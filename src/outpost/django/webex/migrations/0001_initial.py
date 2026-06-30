@@ -10,7 +10,7 @@ class Migration(migrations.Migration):
     initial = True
 
     dependencies = [
-        ("campusonline", "0073_person_titles"),
+        ("campusonline", "0001_initial"),
     ]
 
     operations = [
